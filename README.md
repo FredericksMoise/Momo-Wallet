@@ -69,13 +69,5 @@ There are no other dependencies: the app uses only the Python standard library.
 - **Custom exceptions:** the interface catches `InsufficientFundsError` and `PinError` separately and shows a suitable message.
 - **Separation of concerns:** the model classes know nothing about Tkinter, so you can import and test them without opening a window.
 
-## Limitations
-
-- It is a single-user desktop demo: there is no server, no real authentication service, and the data is a plain JSON file.
-- PIN hashes use the phone number as the salt, which is fine for a demo but not for a real system.
-- The account lock is not saved, so restarting the app unlocks it.
-- Network detection uses number prefixes only and ignores number portability between networks.
-- Money is stored as floats and rounded to 2 decimal places. A real system would use `Decimal` or whole pesewas.
-
-## Author
+**Author**
 <Fredericks Moise Naabah>
