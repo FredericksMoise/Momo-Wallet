@@ -1,7 +1,6 @@
 """
 MoMo Wallet - Lab 3 (Python, Level 200)
 Name: Fredericks Moise Naabah| Index No:2526400352
-
 """
 
 import hashlib
