@@ -70,4 +70,4 @@ There are no other dependencies: the app uses only the Python standard library.
 - **Separation of concerns:** the model classes know nothing about Tkinter, so you can import and test them without opening a window.
 
 **Author**
-<Fredericks Moise Naabah>
+Fredericks Moise Naabah
