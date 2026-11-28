@@ -69,5 +69,5 @@ There are no other dependencies: the app uses only the Python standard library.
 - **Custom exceptions:** the interface catches `InsufficientFundsError` and `PinError` separately and shows a suitable message.
 - **Separation of concerns:** the model classes know nothing about Tkinter, so you can import and test them without opening a window.
 
-**Author**
+**Author:**
 Fredericks Moise Naabah
