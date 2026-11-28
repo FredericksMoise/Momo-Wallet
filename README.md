@@ -78,5 +78,4 @@ There are no other dependencies: the app uses only the Python standard library.
 - Money is stored as floats and rounded to 2 decimal places. A real system would use `Decimal` or whole pesewas.
 
 ## Author
-
 <Fredericks Moise Naabah>
